@@ -1,0 +1,13 @@
+# Copy this file to local.properties and fill in real values.
+# These values are never committed and never packaged.
+sdk.dir=/absolute/path/to/Android/Sdk
+
+# Generated from the GitHub OAuth app registration screen.
+# For OAuth Apps (Device Flow), no client_secret is required.
+GITHUB_OAUTH_CLIENT_ID=YOUR_OAUTH_CLIENT_ID
+
+# Optional: PKCE redirect scheme registered with the GitHub OAuth app.
+GITHUB_REDIRECT_URI=com.genspark.androidbuilder://oauth2callback
+
+# Optional: override the GitHub API host (for GitHub Enterprise).
+# GITHUB_API_BASE_URL=https://github.com/api/v3

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">github.com</domain>
+        <domain includeSubdomains="true">api.github.com</domain>
+        <pin-set expiration="2026-12-31">
+            <!-- Pins will be active only when explicitly enabled.
+                 Default: do NOT pin; rely on system store. -->
+        </pin-set>
+    </domain-config>
+</network-security-config>

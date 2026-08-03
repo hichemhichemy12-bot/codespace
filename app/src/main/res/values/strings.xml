@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Android Projects Builder</string>
+
+    <!-- Login -->
+    <string name="login_title">Sign in to GitHub</string>
+    <string name="login_subtitle">Authorize the app to create, build and manage your Android projects.</string>
+    <string name="login_cta">Sign in with GitHub</string>
+    <string name="login_scopes">Requested scopes: read &amp; write repos, manage Codespaces.</string>
+
+    <!-- Repos -->
+    <string name="repos_title">Your repositories</string>
+    <string name="repos_empty">No repositories yet. Use the + tab to create one.</string>
+    <string name="repos_search_hint">Search repositories</string>
+    <string name="repos_refresh">Refresh</string>
+
+    <!-- Codespace -->
+    <string name="codespace_title">Codespaces</string>
+    <string name="codespace_create">Create Codespace</string>
+    <string name="codespace_open_in_app">Open in browser</string>
+    <string name="codespace_stop">Stop Codespace</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Files</string>
+    <string name="editor_new_file">New file</string>
+    <string name="editor_uploading">Uploading %1$s (%2$d%%)</string>
+    <string name="editor_downloading">Downloading %1$s (%2$d%%)</string>
+
+    <!-- Creator -->
+    <string name="creator_title">Create project</string>
+
+    <!-- Export -->
+    <string name="export_title">Export project</string>
+    <string name="export_building">Building archive…</string>
+    <string name="export_share">Share ZIP</string>
+
+    <!-- Errors -->
+    <string name="err_generic">Something went wrong. Please try again.</string>
+    <string name="err_network">Network error. Check your connection.</string>
+    <string name="err_auth">Sign-in required.</string>
+    <string name="err_rate_limit">GitHub rate limit reached.</string>
+</resources>
